@@ -19,7 +19,7 @@ Which database engine?
 └── OpenSearch    → See reference/opensearch.md
 ```
 
-> **Tip**: For complex multi-step deployments, use the **planner** skill. For an overview of all skills, see [root SKILL.md](../app-platform-router/SKILL.md).
+> **Tip**: For complex multi-step deployments, use the **planner** skill. For an overview of all skills, see [root SKILL.md](../digitalocean-app-platform/SKILL.md).
 
 ---
 

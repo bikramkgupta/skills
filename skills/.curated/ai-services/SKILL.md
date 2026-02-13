@@ -7,7 +7,7 @@ description: Configure DigitalOcean Gradient AI serverless inference and Agent D
 
 Configure DigitalOcean Gradient AI Platform for App Platform applications.
 
-> **Tip**: This is one specialized skill in the App Platform library. For complex multi-step projects, consider using the **planner** skill to generate a staged approach. For an overview of all available skills, see the [root SKILL.md](../app-platform-router/SKILL.md).
+> **Tip**: This is one specialized skill in the App Platform library. For complex multi-step projects, consider using the **planner** skill to generate a staged approach. For an overview of all available skills, see the [root SKILL.md](../digitalocean-app-platform/SKILL.md).
 
 ---
 

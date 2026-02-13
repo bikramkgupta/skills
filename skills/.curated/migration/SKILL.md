@@ -17,7 +17,7 @@ This skill is an honest partner, not a magic wand. It:
 4. **Asks before proceeding** when uncertain
 5. **Never guesses** or ignores incompatibilities
 
-> **Tip**: For complex multi-step migrations, use the **planner** skill first. For all available skills, see [root SKILL.md](../app-platform-router/SKILL.md).
+> **Tip**: For complex multi-step migrations, use the **planner** skill first. For all available skills, see [root SKILL.md](../digitalocean-app-platform/SKILL.md).
 
 ---
 

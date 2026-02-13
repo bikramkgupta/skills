@@ -182,7 +182,7 @@ Flag this to the user: "This `postgres://` → `postgresql://` fix may no longer
 
 **Note**: Heroku eco/basic dynos sleep after 30 min of inactivity. App Platform `apps-s-*` (shared CPU) instances do NOT sleep but are resource-shared. For consistent availability, `apps-s-1vcpu-1gb` is the recommended minimum.
 
-Reference: `skills/.curated/app-platform-router/shared/instance-sizes.yaml` for full list.
+Reference: `skills/.curated/digitalocean-app-platform/shared/instance-sizes.yaml` for full list.
 
 ---
 
@@ -194,7 +194,7 @@ Reference: `skills/.curated/app-platform-router/shared/instance-sizes.yaml` for 
 | `eu` (Dublin/Frankfurt) | Frankfurt 1 | `fra` |
 | `sydney` (Common Runtime) | Sydney 1 | `syd` |
 
-App Platform supports additional regions. See `skills/.curated/app-platform-router/shared/regions.yaml` for full list.
+App Platform supports additional regions. See `skills/.curated/digitalocean-app-platform/shared/regions.yaml` for full list.
 
 ---
 

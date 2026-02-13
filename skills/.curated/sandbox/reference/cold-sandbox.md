@@ -23,7 +23,7 @@ sandbox = Sandbox.create(
     image="python",                    # or "node"
     name="test-sandbox",               # optional, auto-generated if omitted
     region="nyc",                      # nyc, sfo, ams, sgp, etc.
-    instance_size="apps-s-1vcpu-1gb"   # see skills/.curated/app-platform-router/shared/instance-sizes.yaml
+    instance_size="apps-s-1vcpu-1gb"   # see skills/.curated/digitalocean-app-platform/shared/instance-sizes.yaml
 )
 
 # 2. Use

@@ -1,5 +1,5 @@
 ---
-name: app-platform-router
+name: digitalocean-app-platform
 description: Routes DigitalOcean App Platform tasks to specialized sub-skills. Use when working with App Platform deployments, migrations, database configuration, networking, or troubleshooting.
 ---
 
@@ -364,7 +364,7 @@ When a skill completes, it should:
 
 ```
 skills/.curated/
-├── app-platform-router/
+├── digitalocean-app-platform/
 │   ├── SKILL.md
 │   └── shared/
 ├── ai-services/

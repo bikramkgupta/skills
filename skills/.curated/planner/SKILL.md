@@ -7,7 +7,7 @@ description: Generate staged project plans from design through deployment. Use w
 
 Generate staged project plans that break complex projects into manageable, resumable steps - from initial design through coding, testing, to cloud deployment.
 
-> **Tip**: For a complete overview of all available skills, see the [root SKILL.md](../app-platform-router/SKILL.md).
+> **Tip**: For a complete overview of all available skills, see the [root SKILL.md](../digitalocean-app-platform/SKILL.md).
 
 ---
 

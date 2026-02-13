@@ -309,7 +309,7 @@ doctl apps spec validate .do/deploy.template.yaml
 | `apps-s-1vcpu-1gb` | 1 shared | 1 GiB | $12/mo | Default |
 | `apps-d-1vcpu-2gb` | 1 dedicated | 2 GiB | $39/mo | Production |
 
-**Full list:** See [instance-sizes.yaml](../app-platform-router/shared/instance-sizes.yaml)
+**Full list:** See [instance-sizes.yaml](../digitalocean-app-platform/shared/instance-sizes.yaml)
 
 ---
 
@@ -325,10 +325,10 @@ doctl apps spec validate .do/deploy.template.yaml
 
 ## Shared References
 
-- **[AppSpec-Reference.md](../app-platform-router/shared/AppSpec-Reference.md)** — Field-level syntax, constraints
-- **[instance-sizes.yaml](../app-platform-router/shared/instance-sizes.yaml)** — All instance sizes and pricing
-- **[regions.yaml](../app-platform-router/shared/regions.yaml)** — Available regions
-- **[bindable-variables.md](../app-platform-router/shared/bindable-variables.md)** — All bindable variable patterns
+- **[AppSpec-Reference.md](../digitalocean-app-platform/shared/AppSpec-Reference.md)** — Field-level syntax, constraints
+- **[instance-sizes.yaml](../digitalocean-app-platform/shared/instance-sizes.yaml)** — All instance sizes and pricing
+- **[regions.yaml](../digitalocean-app-platform/shared/regions.yaml)** — Available regions
+- **[bindable-variables.md](../digitalocean-app-platform/shared/bindable-variables.md)** — All bindable variable patterns
 
 ---
 

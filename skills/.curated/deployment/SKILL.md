@@ -23,7 +23,7 @@ PUSH MODE (CLI/Actions-driven) — THIS SKILL
 • Good for: CI/CD, automation, GitOps, multi-environment
 ```
 
-> **Tip**: For complex projects, consider the **planner** skill for staged approaches. See [root SKILL.md](../app-platform-router/SKILL.md) for all skills.
+> **Tip**: For complex projects, consider the **planner** skill for staged approaches. See [root SKILL.md](../digitalocean-app-platform/SKILL.md) for all skills.
 
 ---
 

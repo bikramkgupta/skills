@@ -58,7 +58,7 @@ jq --version             # JSON processor
 ### 1. Set Environment
 
 ```bash
-# Choose region matching your App Platform app (see ../app-platform-router/shared/regions.yaml)
+# Choose region matching your App Platform app (see ../digitalocean-app-platform/shared/regions.yaml)
 export DO_SPACES_REGION="syd1"
 export DO_SPACES_ENDPOINT="https://${DO_SPACES_REGION}.digitaloceanspaces.com"
 export APP_NAME="myapp"
@@ -110,7 +110,7 @@ services:
 
 ## Regions
 
-Spaces uses different slugs than App Platform. See [regions.yaml](../app-platform-router/shared/regions.yaml).
+Spaces uses different slugs than App Platform. See [regions.yaml](../digitalocean-app-platform/shared/regions.yaml).
 
 | App Platform | Spaces | Endpoint |
 |--------------|--------|----------|
